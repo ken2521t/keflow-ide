@@ -1,0 +1,6 @@
+@PROJECT: Welcome page
+!RULE: Keep the page self-contained and usable offline.
+#TASK: Create the welcome page
+$FILE: index.html
+<SPEC: Write a single HTML page with the heading "Welcome" and a short introduction.
+?CHECK: Opening index.html shows the heading and introduction.
