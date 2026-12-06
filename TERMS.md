@@ -10,10 +10,12 @@ You may download, install, and use the unmodified official KeFlow IDE executable
 - Personal and educational use.
 - Commercial and professional software development.
 
-## 3. Restrictions
+## 3. Restrictions & Good-Faith Security Research
 Without prior written permission from the author, you may not:
-- Decompile, disassemble, or reverse-engineer the distributed executables beyond what applicable law expressly permits.
-- Repackage, rebrand, or redistribute modified copies of the executables.
+- Repackage, rebrand, commercially copy or resell, or redistribute modified copies of the executables.
+- Extract or reuse proprietary application components to build competing or derivative distributions.
+
+Good-faith security research is permitted: you may inspect the distributed executables locally to verify safety or identify vulnerabilities, provided you do not disrupt external services or redistribute modified binaries, and report findings responsibly via [GitHub Issues](https://github.com/ken2521t/keflow-ide/issues).
 
 ## 4. Third-Party Components
 KeFlow IDE bundles open-source third-party libraries whose license notices are included directly inside the application installation (`third-party-licenses.txt`).
